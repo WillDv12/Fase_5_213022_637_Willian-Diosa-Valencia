@@ -6,7 +6,7 @@ Programa: Ingeniería en Telecomunicaciones
 Estudiante: Willian Diosa Valencia
 
 Resumen de la solución:
-En este video presento la sustentación de la solución al Problema 1 del banco de problemas, el cual consiste en evaluar el nivel de compromiso de las sesiones de clientes en una plataforma digital (Alto, Bajo o Medio), a partir de su duración y número de clics.
+solución al Problema 1 del banco de problemas, el cual consiste en evaluar el nivel de compromiso de las sesiones de clientes en una plataforma digital (Alto, Bajo o Medio), a partir de su duración y número de clics.
 
 El desarrollo se realizó en el lenguaje Python y se divide en dos versiones:
 
